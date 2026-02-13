@@ -1,16 +1,20 @@
 const slides = document.getElementsByClassName("carousel-items");
 let slidePosition = 0;
 const totalSlides = slides.length;
+let timeout;
 
 console.log(totalSlides);
 
 const previousBtn = document.getElementById("carousel-button-prev");
-const autoplayBtn = document.getElementById("carousal-button-autoplay");
+const autoplayBtn = document.getElementById("carousel-button-autoplay");
 const nextBtn = document.getElementById("carousel-button-next");
+const pauseBtn = document.getElementById("carousel-button-pause");
 
 previousBtn.addEventListener('click', (moveToPreviousSlide));
 
-autoplayBtn.addEventListener('click', (autoPlay))
+autoplayBtn.addEventListener('click', (autoPlay));
+
+pauseBtn.addEventListener('click', (stopAutoPlay));
 
 nextBtn.addEventListener('click', (moveToNextSlide));
 
@@ -48,9 +52,13 @@ function moveToPreviousSlide() {
 }
 
 function autoPlay (){
-   setInterval(() => {
+    timeout = setInterval(() => {
         nextBtn.click()
-   }, 2000);
+    }, 2000);
+}
+
+function stopAutoPlay() {
+    clearTimeout(timeout);
 }
 
 

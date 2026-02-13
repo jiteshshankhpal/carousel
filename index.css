@@ -1,11 +1,11 @@
 #carousel {
-    max-width: 800px;
+    max-width: 1200px;
     position: relative;
 }
 
 img {
-    height: 420px;
-    max-width: 800px;
+    height: 620px;
+    max-width: 1200px;
     width: 100%;
     object-fit: cover;
 }
@@ -68,12 +68,12 @@ img {
     }
 }
 
-.autoplay-img {
+.autoplay-img,.pause-img {
     width: 24px;
     height: 24px;
 }
 
-#carousal-button-autoplay {
+#carousel-button-autoplay, #carousel-button-pause {
     height: 40px;
     width: 40px;
     border-radius: 50%;
@@ -81,10 +81,14 @@ img {
     box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.3);
     cursor: pointer;
     position: absolute;
-    left: 50%;
-    top: 400%;
+    left: 45%;
+    top: 600%;
 }
 
-#carousal-button-autoplay:hover {
+#carousel-button-autoplay:hover {
     background-color: rgb(231, 231, 231);
+}
+
+#carousel-button-pause {
+    margin-left: 50px;
 }
